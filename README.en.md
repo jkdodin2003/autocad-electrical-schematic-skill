@@ -119,6 +119,19 @@ Open a new session and invoke `/cad` (or `$cad` in Codex)!
 
 ---
 
+## 🌐 Industrial Automation AI Ecosystem (`jkdodin2003`)
+
+| Repository | Domain & Capabilities |
+| :--- | :--- |
+| **[`autocad-electrical-schematic-skill`](https://github.com/jkdodin2003/autocad-electrical-schematic-skill)** *(This Repo)* | Headless AutoCAD / ACADE (2020–2027+) TrustedDWG Electrical Schematic & Cabinet Layout Skill |
+| **[`eplan-electrical-schematic-skill`](https://github.com/jkdodin2003/eplan-electrical-schematic-skill)** | EPLAN Electric P8 (2.7–2.9 & 2022–2027) Native API Electrical Schematic Skill |
+| **[`inovance-autoshop-mcp`](https://github.com/jkdodin2003/inovance-autoshop-mcp)** | Zero-GUI Headless MCP & Skill for Inovance AutoShop PLCs (`H5U`/`Easy`/`H3U`, 50+ models) |
+| **[`xinje-automation-mcp`](https://github.com/jkdodin2003/xinje-automation-mcp)** | Zero-GUI Headless MCP & Skill for Xinje PLC (`XDPPro` LD/C/ST) & TouchWin HMI (`.txp`) |
+| **[`proface-gpproex-mcp`](https://github.com/jkdodin2003/proface-gpproex-mcp)** | Zero-GUI Headless MCP & Skill for Pro-face GP-Pro EX (`.prx`/`.prxe`, 231 HMIs, 132 PLC drivers) |
+| **[`ai-ics-guide`](https://github.com/jkdodin2003/ai-ics-guide)** | Desktop AI ICS Playbook & Launcher (Tauri v2) for PLC / HMI / EPLAN / AutoCAD Engineers |
+
+---
+
 ## 📄 License
 
 Released under the [MIT License](./LICENSE). Star ⭐ the repo if it saves you hours of electrical CAD rework!
