@@ -1,0 +1,39 @@
+{
+  "project_id": "PRJ-001",
+  "project_name": "示例自动化设备电气控制系统",
+  "client": "",
+  "track": "track1_native_schematic",
+  "standard": "gb2",
+  "paper": "A3",
+  "dwg_version": "2007",
+  "plotter": "AutoCAD PDF (High Quality Print).pc3",
+  "ctb": "monochrome.ctb",
+  "font_ttf": "simhei.ttf",
+  "titleblock": {
+    "designer": "电气工程",
+    "drafter": "CAD制图",
+    "checker": "",
+    "reviewer": "",
+    "process": "GB 5226.1",
+    "standard": "GB/T 4728",
+    "approver": "",
+    "date": "2026.12",
+    "qty": "1",
+    "scale": "1:1"
+  },
+  "layers": {
+    "wires_power": "WIRES_PWR",
+    "wires_control": "WIRES_CTRL",
+    "pe": "PE",
+    "symbols": "SYMS",
+    "tags": "TAGS",
+    "wireno": "WIRENO",
+    "desc": "DESC",
+    "tbd": "TBD"
+  },
+  "audit_blacklist": [
+    "旧项目号示例",
+    "旧客户名示例"
+  ],
+  "delivery_status": "设计审图稿（非施工放行图）"
+}
